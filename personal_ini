@@ -1,0 +1,102 @@
+## This is an example of what your personal configuration might look
+## like.  Uncomment options by removing the '#' in front of them.
+
+[defaults]
+## [defaults] section applies to all formats and sites but may be
+## overridden at several levels.  See
+## https://github.com/JimmXinu/FanFicFare/wiki/INI-File for more
+## details.
+
+## Some sites also require the user to confirm they are adult for
+## adult content.  Uncomment by removing '#' in front of is_adult.
+#is_adult:true
+
+## Don't like the numbers at the start of chapter titles on some
+## sites?  You can use strip_chapter_numbers to strip them off.  Just
+## want to make them all look the same?  Strip them off, then add them
+## back on with add_chapter_numbers.  Don't like the way it strips
+## numbers or adds them back?  See chapter_title_strip_pattern and
+## chapter_title_add_pattern in defaults.ini.
+#strip_chapter_numbers:true
+#add_chapter_numbers:true
+
+
+[epub]
+## Include images from img tags in the body and summary of stories.
+## Images will be converted to jpg for size if possible.  Images work
+## in epub format only.  To get mobi or other format with images,
+## download as epub and use Calibre to convert.
+## true by default, uncomment and set false to not include images.
+#include_images:true
+
+## If set false, the summary will have all html stripped for safety.
+## Both this and include_images must be true to get images in the
+## summary.
+## true by default, uncomment and set false to not keep summary html.
+#keep_summary_html:true
+
+## If set true, and there isn't a specific cover image, the first
+## image found in the story will be made the cover image.  If
+## keep_summary_html is true, images in the summary will be before any
+## in chapters.
+## true by default, uncomment and set false to turn off
+#make_firstimage_cover:true
+
+
+## Most common, I expect will be using this to save username/passwords
+## for different sites.  Here are a few examples.  See defaults.ini
+## for the full list.
+
+[archiveofourown.org]
+username:XXXXXXXX
+password:XXXXXXXX
+
+
+## This section will override anything in the system defaults or other
+## sections here.
+[overrides]
+extra_valid_entries:fandoms, freeformtags, freefromtags,  ao3categories, comments, chapterslashtotal, chapterstotal, kudos,  hits, bookmarks, collections, byline, bookmarked, bookmarktags,  bookmarksummary, bookmarkprivate, bookmarkrec, restricted, series00,  series01, series02, series03, series04, series05, series06, series07,  series08, series09, series00Url, series01Url, series02Url, series03Url,   series04Url, series05Url, series06Url, series07Url, series08Url, series90Url,  series00HTML, series01HTML, series02HTML, series03HTML, series04HTML,  series05HTML, series06HTML, series07HTML, series08HTML, series09HTML 
+fandoms_label:Fandoms 
+freeformtags_label:Freeform Tags 
+freefromtags_label:Freeform Tags 
+ao3categories_label:AO3 Categories 
+comments_label:Comments 
+chapterslashtotal_label:Chapters/Total Chapters 
+chapterstotal_label:Total Chapters 
+kudos_label:Kudos hits_label:Hits collections_label:Collections 
+## Count of bookmarks on story by all users bookmarks_label:Bookmarks 
+## Tags & Summary from *your* bookmark on the story.  Only collected 
+## if always_login:true bookmarked_label:I Bookmarked Story bookmarktags_label:My Bookmark Tags 
+bookmarksummary_label:My Bookmark Summary 
+bookmarkprivate_label:My Bookmark Private 
+bookmarkrec_label:My Bookmark Rec 
+restricted_label:Restricted to Registered Users 
+series00HTML_label:Series 
+series01HTML_label:Additional Series 
+series02HTML_label:Additional Series 
+series03HTML_label:Additional Series 
+series04HTML_label:Additional Series 
+series05HTML_label:Additional Series 
+series06HTML_label:Additional Series 
+series07HTML_label:Additional Series 
+series08HTML_label:Additional Series 
+series09HTML_label:Additional Series  
+make_linkhtml_entries:series00,series01,series02,series03,series04,series05,series06,series07,series08,series09  
+titlepage_entries: seriesHTML,category,genre,language,characters,ships,status,datePublished,dateUpdated,dateCreated,rating,warnings,numChapters,numWords,site,description extra_titlepage_entries: fandoms,freeformtags,ao3categories,comments,chapterslashtotal,chapterstotal,kudos,hits,bookmarks,bookmarked,bookmarktags,bookmarksummary,series01HTML,series02HTML,series03HTML,series04HTML,series05HTML,series06HTML,series07HTML,series08HTML,series09HTML,byline  
+custom_columns_settings: 
+
+ series=>#multiseries,a
+ series00=>#multiseries,a
+ series01=>#multiseries,a
+ series02=>#multiseries,a
+ series03=>#multiseries,a
+ series04=>#multiseries,a
+ series05=>#multiseries,a
+ series06=>#multiseries,a
+ series07=>#multiseries,a
+ series08=>#multiseries,a
+ series09=>#multiseries,a
+
+## default varies by site.  Set true here to force all sites to
+## collect series.
+#collect_series: true
